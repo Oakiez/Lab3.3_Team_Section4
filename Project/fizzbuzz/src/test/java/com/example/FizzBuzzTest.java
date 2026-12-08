@@ -11,4 +11,11 @@ public class FizzBuzzTest {
     void returnsNumberWhenNotMultiple() {
         assertEquals("1", new FizzBuzz().convert(1));
     }
+
+    @Test
+    void returnsFizzWhenMultipleOf3() {
+        FizzBuzz fb = new FizzBuzz();
+        assertEquals("Fizz", fb.convert(3));
+        assertEquals("Fizz", fb.convert(99));
+    }
 }
