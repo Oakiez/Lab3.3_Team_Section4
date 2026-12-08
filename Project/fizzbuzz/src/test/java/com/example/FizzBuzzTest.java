@@ -3,19 +3,20 @@ package com.example;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
-/**
- * Unit test for simple App.
- */
 public class FizzBuzzTest {
+
+
     @Test
-    void returnsNumberWhenNotMultiple() {
-        assertEquals("1", new FizzBuzz().convert(1));
+    public void testNormalNumber() {
+        FizzBuzz fb = new FizzBuzz();
+        assertEquals("1", fb.convert(1));
     }
 
     @Test
-    void returnsFizzWhenMultipleOf3() {
+    public void testBuzz() {
         FizzBuzz fb = new FizzBuzz();
-        assertEquals("Fizz", fb.convert(3));
-        assertEquals("Fizz", fb.convert(99));
+        assertEquals("Buzz", fb.convert(5));
+        assertEquals("Buzz", fb.convert(10));
     }
-}
+
+} // <-- ปีกกาปิดท้ายไฟล์
